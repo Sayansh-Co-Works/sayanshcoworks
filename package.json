@@ -1,0 +1,15 @@
+{
+  "name": "sayanshcoworks",
+  "version": "1.0.0",
+  "description": "Sayansh Coworks website — HTML, Tailwind CSS, vanilla JS",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --watch",
+    "build": "tailwindcss -i ./src/input.css -o ./assets/css/style.css --minify"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  },
+  "private": true
+}
